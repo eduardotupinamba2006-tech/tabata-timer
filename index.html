@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabata Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+  <main class="card">
+    <h1>Tabata Timer</h1>
+
+    <div class="config">
+      <div class="field">
+        <label for="prepare">Preparação (s)</label>
+        <input type="number" id="prepare" min="0" value="10">
+      </div>
+      <div class="field">
+        <label for="work">Exercício (s)</label>
+        <input type="number" id="work" min="1" value="20">
+      </div>
+      <div class="field">
+        <label for="rest">Descanso (s)</label>
+        <input type="number" id="rest" min="0" value="10">
+      </div>
+      <div class="field">
+        <label for="rounds">Séries</label>
+        <input type="number" id="rounds" min="1" value="8">
+      </div>
+    </div>
+
+    <div class="phase" id="phase">Pronto</div>
+    <div class="time" id="time">00:00</div>
+    <div class="round-info" id="round-info"></div>
+
+    <div class="controls">
+      <button id="start">Iniciar</button>
+      <button id="reset">Zerar</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
